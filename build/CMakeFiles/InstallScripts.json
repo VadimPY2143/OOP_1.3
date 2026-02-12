@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/user/Student/Lab/oop_1.3/build/cmake_install.cmake",
+		"/Users/user/Student/Lab/oop_1.3/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/user/Student/Lab/oop_1.3/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Users/user/Student/Lab/oop_1.3/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

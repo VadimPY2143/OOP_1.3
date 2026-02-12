@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/money_program.dir/Source.cpp.o CMakeFiles/money_program.dir/Money.cpp.o -o money_program
